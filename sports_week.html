@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharmacology Lecture Notes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    details > summary {
+      list-style: none;
+      cursor: pointer;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+  <header class="bg-blue-800 text-white px-6 py-4 shadow-md sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto">
+      <p class="text-xs text-blue-200 uppercase tracking-widest mb-0.5 font-medium">
+        Medical Lecture Notes
+      </p>
+      <h1 class="text-lg font-bold leading-tight">
+        Comprehensive Pharmacology
+      </h1>
+    </div>
+  </header>
+
+  <div class="max-w-5xl mx-auto flex gap-0 md:gap-6 px-2 md:px-6 py-6">
+    <aside class="hidden md:block w-52 shrink-0">
+      <div class="sticky top-20 bg-white border border-gray-200 rounded-xl p-4 shadow-sm">
+        <p class="text-xs font-semibold text-gray-500 uppercase tracking-widest mb-3">
+          Contents
+        </p>
+        <nav class="space-y-1">
+          <a href="#part1" class="block w-full text-left text-sm px-3 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">Part 1: Basic Principles</a>
+          <a href="#part2" class="block w-full text-left text-sm px-3 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">Part 2: Pro-Drug</a>
+          <a href="#part3" class="block w-full text-left text-sm px-3 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">Part 3: Pharmacokinetics</a>
+          <a href="#part4" class="block w-full text-left text-sm px-3 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">Part 4: Pharmacodynamics</a>
+          <a href="#part5" class="block w-full text-left text-sm px-3 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">Part 5: Clinical & Exam</a>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="flex-1 min-w-0 space-y-2">
+
+      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
+        <h2 id="part1" class="text-xl font-bold text-blue-800 border-b-2 border-blue-200 pb-2 mb-4 mt-8 first:mt-0">Part 1: Basic Principles</h2>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">1. Definition & Etymology</h3>
+        
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Pharmacology: </span>
+          <span class="text-gray-700">Derived from Greek <em>Pharmacon</em> (Drug) + <em>Logos</em> (Study). "The study of substances that interact with living systems through chemical processes, especially by binding to regulatory molecules and activating or inhibiting normal body processes."</span>
+        </div>
+        
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Drug: </span>
+          <span class="text-gray-700">Derived from French word <em>'Drogue'</em> meaning 'Dry Herb' (কারণ প্রাচীনকালে ভেষজ উদ্ভিদই ছিল ওষুধের একমাত্র উৎস).</span>
+        </div>
+
+        <div class="bg-red-50 border-l-4 border-red-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+          <span class="font-semibold text-red-700">⚠ Important: </span>
+          <strong>WHO Definition (Must Memorize for Viva):</strong> "A Drug is any substance or product that is used or intended to be used to modify or explore physiological systems or pathological states for the benefit of the recipient."
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">2. Purpose of Drug Administration</h3>
+        <p class="text-sm text-gray-600 mb-2">ড্রাগ মূলত ৪টি কারণে ব্যবহার করা হয়:</p>
+        
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">#</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Purpose</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">1</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">Diagnosis</span> — রোগ নির্ণয়ে</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Barium Sulfate (X-ray), Radioactive Iodine (Thyroid scan)</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">2</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Prevention</span> — রোগ প্রতিরোধে</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Vaccines, Prophylactic antibiotics</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">3</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-purple-100 text-purple-800">Cure</span> — রোগ নিরাময়ে</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Antibiotics for bacterial infection</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">4</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-orange-100 text-orange-800">Control</span> — রোগ নিয়ন্ত্রণে (পুরোপুরি সারে না)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Anti-hypertensives, Insulin for Diabetes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">3. Nomenclature of Drugs (নামকরণ)</h3>
+        <p class="text-sm text-gray-600 mb-2">একটি ড্রাগের নামকরণের ৩–৪টি ধাপ থাকে।</p>
+        
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Step</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Name Type</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">1</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Code Name</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Bay o 9867</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ল্যাবে গবেষণার সময় দেওয়া নাম</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">2</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Chemical Name</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Acetylsalicylic acid</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">রাসায়নিক গঠন অনুযায়ী নাম — মনে রাখা কঠিন</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">3</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Generic Name (Non-proprietary)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Metronidazole, Paracetamol</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">অফিশিয়াল সায়েন্টিফিক নাম। Internationally recognized, Unbiased, Cheap</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">4</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Trade/Brand Name (Proprietary)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Filmet, Amodis, Napa</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">কোম্পানি দেওয়া নাম। বাংলাদেশে কোয়ালিটি কন্ট্রোলের অভাবে অনেক সময় ডাক্তাররা Trade Name লিখতে বাধ্য হন</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
+        <h2 id="part2" class="text-xl font-bold text-blue-800 border-b-2 border-blue-200 pb-2 mb-4 mt-8 first:mt-0">Part 2: Pro-Drug</h2>
+        <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">Very Important</span>
+
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Pro-drug: </span>
+          <span class="text-gray-700">An inactive or less active chemical derivative of a drug that is biotransformed in the body to the active drug.</span>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">Why Use Pro-drugs? (Clinical Rationale)</h3>
+        
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Purpose</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Pro-drug</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Active Form</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Mechanism / Benefit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Improve Absorption & Distribution</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Levodopa</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Dopamine</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ডোপামিন BBB ক্রস করতে পারে না, কিন্তু লেভোডোপা পারে। ব্রেইনে গিয়ে ডোপামিনে কনভার্ট হয় (Parkinsonism).</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Increase Duration</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Bacampicillin</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Ampicillin</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">সরাসরি এমপিসিলিন দ্রুত বের হয়ে যায় ও ডায়রিয়া করে। বেকাম্পিসিলিন শোষণ ভালো, ডায়রিয়া হয় না।</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Reduce Toxicity (GI Irritation)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Aspirin</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Salicylic Acid</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">স্যালিসাইলিক এসিড সরাসরি খেলে স্টমাক ইরিটেশন হয়। অ্যাসপিরিন (এসিটাইল গ্রুপ যুক্ত) কম ইরিটেটিং।</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Site Specificity</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Cyclophosphamide</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Aldophosphamide</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">অ্যান্টিক্যান্সার ড্রাগ। লিভারে গিয়ে অ্যাক্টিভ হয়, তাই শরীরের অন্য টিস্যুর ক্ষতি কম।</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Viral Target</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Zidovudine</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Zidovudine Triphosphate</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ভাইরাল এনজাইম দ্বারা অ্যাক্টিভেটেড হয়ে শুধু ভাইরাস আক্রান্ত সেলকে মারে।</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Stability</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Omeprazole</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Sulfenamide</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">স্টমাকের এসিডে নষ্ট হওয়া থেকে বাঁচাতে এন্টেরিক কোটেড গ্র্যানিউল — অন্ত্রে গিয়ে শোষিত হয়।</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
+        <h2 id="part3" class="text-xl font-bold text-blue-800 border-b-2 border-blue-200 pb-2 mb-4 mt-8 first:mt-0">Part 3: Pharmacokinetics (ADME)</h2>
+        <p class="text-sm text-blue-700 font-medium mb-4 italic">"What the body does to the drug."</p>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">A. Drug Passage Across Membranes</h3>
+        <p class="text-sm text-gray-600 mb-2">ড্রাগ মেমব্রেন ক্রস করবে কি না, তা ৩টি ফ্যাক্টরের ওপর নির্ভর করে:</p>
+
+        <div class="space-y-4">
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold text-gray-800 text-sm mb-2">1. Molecular Size & Weight</p>
+            <p class="text-sm text-gray-600 mb-2">Ideal MW: 100–1000 Daltons. Pore Size ~4 Å.</p>
+            <p class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1">Clinical Implications:</p>
+            <ul class="list-disc list-inside space-y-1 text-sm text-gray-700 my-2 pl-2">
+              <li><strong>Heparin</strong> (MW 20,000–40,000): অনেক বড় মলিকিউল। প্লাসেন্টা ক্রস করতে পারে না। তাই <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Pregnancy-তে Safe</span> Anticoagulant।</li>
+              <li><strong>Warfarin</strong> (MW small): প্লাসেন্টা ক্রস করে — Teratogenicity করে। <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">গর্ভাবস্থায় নিষিদ্ধ</span>।</li>
+              <li><strong>Insulin</strong> (MW ~5808): বড় প্রোটিন। ওরাল রুটে এনজাইমে ভেঙে যায়। তাই <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-orange-100 text-orange-800">Injection দিতে হয়</span>।</li>
+            </ul>
+          </div>
+
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold text-gray-800 text-sm mb-2">2. Ionization & pH (Henderson-Hasselbalch Concept)</p>
+            <div class="grid grid-cols-2 gap-3 mb-3">
+              <div class="bg-green-50 border border-green-200 rounded p-2 text-sm text-center">
+                <span class="font-bold text-green-800">Un-ionized</span><br />
+                <span class="text-green-700">= Lipid Soluble</span><br />
+                <span class="text-green-700">= Absorbed ✓</span>
+              </div>
+              <div class="bg-red-50 border border-red-200 rounded p-2 text-sm text-center">
+                <span class="font-bold text-red-800">Ionized</span><br />
+                <span class="text-red-700">= Water Soluble</span><br />
+                <span class="text-red-700">= Excreted ✗</span>
+              </div>
+            </div>
+            <ul class="list-disc list-inside space-y-1 text-sm text-gray-700 my-2 pl-2">
+              <li>Acidic Drug (pKa &lt;7, e.g., Aspirin pKa=3.5) in Acidic Media → Un-ionized → Absorbed.</li>
+              <li>Basic Drug in Basic Media → Un-ionized → Absorbed (e.g., Pethidine).</li>
+            </ul>
+            
+            <div class="border border-blue-200 rounded-lg my-3 overflow-hidden group">
+              <details>
+                <summary class="w-full text-left px-4 py-3 bg-blue-50 hover:bg-blue-100 transition-colors flex justify-between items-start gap-2 outline-none">
+                  <span class="font-medium text-blue-900 text-sm">🎓 VIVA: Aspirin (Acidic) কোথায় বেশি শোষণ হয়?</span>
+                  <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto hidden group-open:block">−</span>
+                  <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto group-open:hidden">+</span>
+                </summary>
+                <div class="px-4 py-3 bg-white text-sm text-gray-700">
+                  <p><strong>Ans: Small Intestine (ক্ষুদ্রান্ত্র)।</strong><br />যদিও স্টমাক এসিডিক (pH 1–2), কিন্তু অন্ত্রের Surface Area বিশাল (Villi & Microvilli)। Fick's Law of Diffusion অনুযায়ী, সারফেস এরিয়া pH-এর প্রভাবকে ছাপিয়ে যায়। তাই মূল শোষণ অন্ত্রেই হয়。</p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold text-gray-800 text-sm mb-2">3. Lipid/Water Partition Coefficient</p>
+            <p class="text-sm text-gray-600 mb-2">যে ড্রাগের লিপিড ও ওয়াটার মিডিয়াতে মিশে থাকার অনুপাত বেশি, সে তত দ্রুত টিস্যুতে ছড়ায়।</p>
+            <div class="overflow-x-auto my-4">
+              <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+                <thead>
+                  <tr class="bg-gray-100">
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Drug</th>
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Blood-gas Coefficient</th>
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Induction Speed</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="bg-white">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Ether</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">12 (High)</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Slow Induction & Recovery — রক্তে মিশে থাকে</td>
+                  </tr>
+                  <tr class="bg-gray-50">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Nitrous Oxide</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">0.47 (Low)</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Rapid Induction & Recovery — দ্রুত ব্রেইনে যায়</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">B. Absorption & Bioavailability</h3>
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Bioavailability (F): </span>
+          <span class="text-gray-700">The fraction of unchanged drug reaching the systemic circulation.</span>
+        </div>
+
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Route</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Bioavailability</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Reason</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">IV</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">100%</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">No absorption barrier</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Intra-arterial</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">&lt;100%</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Drug may be trapped in tissues</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Oral</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">&lt;100%</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Incomplete absorption + First Pass Metabolism</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="border border-orange-200 bg-orange-50 rounded-lg p-4 my-3">
+          <p class="font-semibold text-orange-800 text-sm mb-1">First Pass Metabolism</p>
+          <p class="text-sm text-gray-700">লিভার বা অন্ত্রের দেওয়ালে (Intestinal Wall, Portal Vein, Liver) ড্রাগ সিস্টেমিক সার্কুলেশনে পৌঁছানোর আগেই মেটাবলাইজড হয়ে যাওয়া।</p>
+          <p class="text-sm text-gray-700 mt-2"><strong>High First Pass drugs:</strong> Nitroglycerin (NTG), Propranolol, Morphine, Lignocaine.</p>
+          <p class="text-sm text-gray-700 mt-1"><strong>Solution:</strong> ওরাল ডোজ বেশি দেওয়া অথবা Sublingual/Parenteral route ব্যবহার করা (NTG জিহ্বার নিচে দেওয়া হয়)।</p>
+        </div>
+
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Bioequivalence: </span>
+          <span class="text-gray-700">দুটি ভিন্ন কোম্পানির ড্রাগ যদি শরীরে গিয়ে একই Bioavailability প্রদর্শন করে, তবে তাদের Bioequivalent বলা হয়।</span>
+        </div>
+
+        <div class="bg-yellow-50 border-l-4 border-yellow-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+          <strong>Clinical Importance:</strong> Narrow Therapeutic Index ড্রাগের ক্ষেত্রে (Digoxin, Antiepileptics) ব্র্যান্ড পরিবর্তন বিপজ্জনক — সামান্য Bioavailability কম-বেশিতেই Toxicity বা Failure হতে পারে।
+        </div>
+
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Enterohepatic Circulation: </span>
+          <span class="text-gray-700">কিছু ড্রাগ (Oral Contraceptives, Doxycycline) বাইল দিয়ে ইন্টেস্টাইনে আসে। ব্যাকটেরিয়াল এনজাইম (Beta-glucuronidase) ড্রাগটিকে আবার ফ্রি করে, ফলে পুনরায় শোষিত হয়। একারণেই অ্যান্টিবায়োটিক খেলে পিলের কার্যকারিতা কমে যেতে পারে (Contraceptive Failure)।</span>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">C. Distribution</h3>
+        <div class="space-y-4">
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold text-gray-800 text-sm mb-2">1. Plasma Protein Binding</p>
+            <ul class="list-disc list-inside space-y-1 text-sm text-gray-700 my-2 pl-2">
+              <li>Acidic drugs bind → Albumin. Basic drugs bind → Alpha-1 acid glycoprotein.</li>
+              <li><strong>Bound Drug</strong> = Inactive/Reserve. <strong>Free Drug</strong> = Active/Excreted.</li>
+            </ul>
+            <div class="bg-red-50 border-l-4 border-red-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+              <span class="font-semibold text-red-700">⚠ Important: </span>
+              <strong>Drug Interaction (Displacement):</strong> Warfarin (99% bound) + Aspirin → Aspirin displaces Warfarin from protein → Free Warfarin বেড়ে যায় → <strong>Massive Bleeding Risk!</strong>
+            </div>
+            <div class="bg-yellow-50 border-l-4 border-yellow-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+              <strong>Disease State:</strong> Liver/Kidney disease-এ Albumin কমে (Hypoalbuminemia) → Highly protein-bound ড্রাগের (Phenytoin) ডোজ কমাতে হয়।
+            </div>
+          </div>
+
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold text-gray-800 text-sm mb-2">2. Apparent Volume of Distribution (Vd)</p>
+            <div class="bg-gray-100 rounded p-3 text-sm text-center my-2 font-mono">
+              Vd = Total amount of drug in body ÷ Plasma concentration
+            </div>
+            <div class="overflow-x-auto my-4">
+              <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+                <thead>
+                  <tr class="bg-gray-100">
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Vd</th>
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Meaning</th>
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Dialysis?</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="bg-white">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">High Vd</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ড্রাগ টিস্যুতে লুকিয়ে (Lipid soluble), প্লাজমাতে কম</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Digoxin, Chloroquine</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">অকার্যকর ✗</span></td>
+                  </tr>
+                  <tr class="bg-gray-50">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Low Vd</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ড্রাগ রক্তেই আছে (High MW / Protein bound)</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Heparin, Warfarin</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">কার্যকর ✓</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold text-gray-800 text-sm mb-2">3. Tissue Storage (Toxicity Sites)</p>
+            <div class="overflow-x-auto my-4">
+              <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+                <thead>
+                  <tr class="bg-gray-100">
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Site</th>
+                    <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Drug</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="bg-white">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Bone / Teeth</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Tetracycline (Chelation with Calcium)</td>
+                  </tr>
+                  <tr class="bg-gray-50">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Retina</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Chloroquine</td>
+                  </tr>
+                  <tr class="bg-white">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Fat</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Thiopental (Anesthesia)</td>
+                  </tr>
+                  <tr class="bg-gray-50">
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Thyroid</td>
+                    <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Iodine</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">D. Metabolism & Elimination</h3>
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Plasma Half-life (t½): </span>
+          <span class="text-gray-700">সময় লাগে প্লাজমা কনসেন্ট্রেশন ৫০% হতে।</span>
+        </div>
+
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Concept</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Details</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Steady State Concentration</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ড্রাগের Input = Output। এটি achieve করতে 4–5টি half-life লাগে।</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">—</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Loading Dose</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Long half-life ড্রাগে steady state-এ পৌঁছাতে অনেক দিন লাগে। Emergency-তে বড় ডোজ দিয়ে saturate করা হয়, পরে Maintenance Dose দেওয়া হয়।</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Digoxin (t½ = 36h) → <span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-orange-100 text-orange-800">৭–১০ দিন অপেক্ষা করতে হত</span></td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Pulse Dosing</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Short half-life ড্রাগকে বারবার না দিয়ে একবারে বড় ডোজ দেওয়া হয় (Post-antibiotic effect).</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Penicillin (t½ ~30 min)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
+        <h2 id="part4" class="text-xl font-bold text-blue-800 border-b-2 border-blue-200 pb-2 mb-4 mt-8 first:mt-0">Part 4: Pharmacodynamics</h2>
+        <p class="text-sm text-blue-700 font-medium mb-4 italic">"What the drug does to the body."</p>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">1. Target Structures</h3>
+        <ul class="list-disc list-inside space-y-1 text-sm text-gray-700 my-2 pl-2">
+          <li><strong>Receptors:</strong> Beta blockers, Atropine</li>
+          <li><strong>Ion Channels:</strong> Calcium channel blockers, Local anesthetics (block Na⁺ channel)</li>
+          <li><strong>Enzymes:</strong> ACE inhibitors, NSAIDs (inhibit COX enzyme)</li>
+          <li><strong>Carrier Molecules:</strong> SSRIs (inhibit Serotonin reuptake), Omeprazole (inhibit Proton pump)</li>
+          <li><strong>Non-specific:</strong> Antacids (Chemical), Mannitol (Osmotic)</li>
+        </ul>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">2. Receptor Types (Signal Transduction)</h3>
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Receptor Type</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Speed</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Mechanism</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Ligand-gated Ion Channel</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Milliseconds (Fastest)</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Direct channel opening</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Nicotinic, GABA</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">G-Protein Coupled (GPCR)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-blue-100 text-blue-800">Seconds</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Second messenger (cAMP, Ca²⁺)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Adrenaline, Muscarinic</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Enzyme-linked</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-orange-100 text-orange-800">Minutes</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Phosphorylation (Tyrosine Kinase)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Insulin, Growth Factor</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Nuclear / DNA-linked</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">Hours/Days (Slowest)</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Gene transcription & Protein synthesis</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Steroids, Thyroid hormone</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="border border-gray-200 rounded-lg p-4 my-3 bg-gray-50">
+          <p class="font-semibold text-gray-800 text-sm mb-2">G-Protein Types:</p>
+          <ul class="list-disc list-inside space-y-1 text-sm text-gray-700 my-2 pl-2">
+            <li><strong>Gs (Stimulatory):</strong> Adenylyl cyclase বাড়ায় → cAMP বাড়ে → Heart rate বাড়ে (Beta-1)</li>
+            <li><strong>Gi (Inhibitory):</strong> Adenylyl cyclase কমায় → cAMP কমে → Heart rate কমে (M2)</li>
+            <li><strong>Gq:</strong> Phospholipase C অ্যাক্টিভ করে → IP3/DAG pathway</li>
+          </ul>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">3. Drug-Receptor Bond Types</h3>
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Bond Type</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Strength</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Reversibility</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Covalent</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">শক্তিশালী</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">Irreversible</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Phenoxybenzamine, Organophosphates</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Electrostatic / Hydrogen / Van der Waals</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">দুর্বল</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Reversible</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">অধিকাংশ ড্রাগ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">4. Terminology (The "Chair" Analogy)</h3>
+        <div class="grid grid-cols-3 gap-3 my-3 text-sm text-center">
+          <div class="bg-blue-50 border border-blue-200 rounded-lg p-3">
+            <p class="font-bold text-blue-800">Affinity</p>
+            <p class="text-gray-600 mt-1">রিসেপ্টরের সাথে বাইন্ড করার ক্ষমতা</p>
+          </div>
+          <div class="bg-purple-50 border border-purple-200 rounded-lg p-3">
+            <p class="font-bold text-purple-800">Efficacy</p>
+            <p class="text-gray-600 mt-1">বাইন্ড করার পর রেসপন্স বা কাজ করার ক্ষমতা</p>
+          </div>
+          <div class="bg-green-50 border border-green-200 rounded-lg p-3">
+            <p class="font-bold text-green-800">Potency</p>
+            <p class="text-gray-600 mt-1">কত কম ডোজে কাজ হয়</p>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Term</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Affinity</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Efficacy (Score)</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Agonist</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Yes (+)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Max Response (1)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Adrenaline, Morphine</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Antagonist</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Yes (+)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">No Response (0)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Atropine, Naloxone</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Partial Agonist</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Yes (+)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Sub-maximal (>0, &lt;1)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Pindolol</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Inverse Agonist</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Yes (+)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Negative Response (−1)</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Benzodiazepine inverse agonists</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">5. Receptor Regulation</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-3">
+          <div class="bg-red-50 border border-red-200 rounded-lg p-4 text-sm">
+            <p class="font-bold text-red-800 mb-1">↓ Down-regulation</p>
+            <p class="text-gray-700">বেশি Agonist ব্যবহার করলে রিসেপ্টর সংখ্যা কমে যায়।</p>
+            <p class="text-gray-600 mt-1 italic">e.g., Salbutamol in Asthma — কাজ কমে যায়</p>
+          </div>
+          <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm">
+            <p class="font-bold text-blue-800 mb-1">↑ Up-regulation</p>
+            <p class="text-gray-700">বেশি Antagonist (Blocker) ব্যবহার করলে শরীর রিসেপ্টর সংখ্যা বাড়িয়ে দেয়।</p>
+            <p class="text-red-700 mt-1 font-medium">⚠ Danger: Beta-blocker হঠাৎ বন্ধ করলে → Rebound Hypertension। ধীরে ধীরে (Tapering) বন্ধ করতে হয়।</p>
+          </div>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">6. Therapeutic Index (TI)</h3>
+        <div class="bg-gray-100 rounded p-3 text-sm text-center my-2 font-mono">
+          TI = LD₅₀ (Lethal Dose) ÷ ED₅₀ (Effective Dose)
+        </div>
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">TI Type</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Safety</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Examples</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Wide TI</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Safe</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Penicillin, Paracetamol</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">Narrow TI</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Unsafe — Monitor carefully</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Digoxin, Warfarin, Lithium, Theophylline</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
+        <h2 id="part5" class="text-xl font-bold text-blue-800 border-b-2 border-blue-200 pb-2 mb-4 mt-8 first:mt-0">Part 5: Clinical Pharmacology & Exam Favorites</h2>
+
+        <div class="border border-blue-200 rounded-lg my-3 overflow-hidden group">
+          <details>
+            <summary class="w-full text-left px-4 py-3 bg-blue-50 hover:bg-blue-100 transition-colors flex justify-between items-start gap-2 outline-none">
+              <span class="font-medium text-blue-900 text-sm">🎓 VIVA: প্যারাসিটামল কি NSAID? এর সাথে কি গ্যাসের ওষুধ লাগবে?</span>
+              <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto hidden group-open:block">−</span>
+              <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto group-open:hidden">+</span>
+            </summary>
+            <div class="px-4 py-3 bg-white text-sm text-gray-700">
+              <div class="text-sm text-gray-700 space-y-2">
+                <p><strong>Ans: না, Paracetamol is NOT an NSAID.</strong></p>
+                <p><strong>NSAID</strong> (e.g., Diclofenac) পেরিফেরাল COX ব্লক করে → inflammation কমায় কিন্তু স্টমাকের protective prostaglandin কমিয়ে আলসার করে।</p>
+                <p><strong>Paracetamol</strong> কাজ করে Centrally (CNS COX)। পেরিফেরাল inflammation কমায় না এবং স্টমাকের ক্ষতি করে কাশী করে না। তাই এটি Analgesic & Antipyretic কিন্তু Anti-inflammatory নয়।</p>
+                <p>এর সাথে PPI (Omeprazole) খাওয়া mandatory নয়।</p>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="border border-blue-200 rounded-lg my-3 overflow-hidden group">
+          <details>
+            <summary class="w-full text-left px-4 py-3 bg-blue-50 hover:bg-blue-100 transition-colors flex justify-between items-start gap-2 outline-none">
+              <span class="font-medium text-blue-900 text-sm">🎓 VIVA: Antipsychotics ও Parkinsonism — কেন হয়? কী করবেন?</span>
+              <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto hidden group-open:block">−</span>
+              <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto group-open:hidden">+</span>
+            </summary>
+            <div class="px-4 py-3 bg-white text-sm text-gray-700">
+              <div class="text-sm text-gray-700 space-y-2">
+                <p><strong>Scenario:</strong> সিজোফ্রেনিয়ার রোগী Haloperidol খাচ্ছে, হাত-পা কাঁপা (Parkinsonism / EPS) শুরু হলো।</p>
+                <p><strong>Reason:</strong> হ্যালোপেরিডল Dopamine (D2) Blocker। Nigrostriatal pathway-তে ডোপামিন ব্লক হলে Parkinsonism-এর লক্ষণ হয়।</p>
+                <p><strong>Treatment:</strong> Procyclidine (Anticholinergic) দিতে হবে ব্যালেন্স ঠিক করতে।</p>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="border border-blue-200 rounded-lg my-3 overflow-hidden group">
+          <details>
+            <summary class="w-full text-left px-4 py-3 bg-blue-50 hover:bg-blue-100 transition-colors flex justify-between items-start gap-2 outline-none">
+              <span class="font-medium text-blue-900 text-sm">🎓 VIVA: Antidepressants কেন কাজ করতে ২–৩ সপ্তাহ লাগে?</span>
+              <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto hidden group-open:block">−</span>
+              <span class="text-blue-500 font-bold text-lg leading-none mt-0.5 ml-auto group-open:hidden">+</span>
+            </summary>
+            <div class="px-4 py-3 bg-white text-sm text-gray-700">
+              <p class="text-sm text-gray-700">Serotonin/Norepinephrine level বাড়ানোই মুখ্য নয়। Receptor Down-regulation এবং Neurogenesis (BDNF mediated) হতে সময় লাগে — তাই lag time ২–৩ সপ্তাহ।</p>
+            </div>
+          </details>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">Drug Interaction with Milk</h3>
+        <div class="bg-red-50 border-l-4 border-red-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+          <span class="font-semibold text-red-700">⚠ Important: </span>
+          Tetracycline এবং Ciprofloxacin দুধ বা Antacid (Ca, Mg, Al) এর সাথে খাওয়া যাবে না — Chelation হয়ে ড্রাগ অকার্যকর হয়ে যাবে।
+        </div>
+        <div class="bg-yellow-50 border-l-4 border-yellow-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+          <strong>Exception:</strong> Doxycycline দুধে খাওয়া যায়।
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">Adverse Drug Reactions (ADR)</h3>
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Type</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Name</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Dose Relation</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Predictability</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-orange-100 text-orange-800">Type A</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Augmented</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ডোজ কমালে কমে</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Predictable</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Insulin → Hypoglycemia</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">Type B</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Bizarre</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">ডোজের সাথে সম্পর্ক নেই</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Unpredictable</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"></td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">↳ Idiosyncrasy</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">—</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Genetic</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">G6PD deficiency-তে Primaquine → Hemolysis</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">↳ Hypersensitivity</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">—</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Immune-mediated</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Penicillin allergy (Anaphylaxis)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">Pregnancy Category (Teratogenicity)</h3>
+        <div class="overflow-x-auto my-4">
+          <table class="min-w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Category</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Meaning</th>
+                <th class="px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200">Examples</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800">Category A</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Safe</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Folic acid</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-orange-100 text-orange-800">Category D</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">রিস্ক আছে কিন্তু life-saving হলে দেওয়া যাবে</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Antiepileptics</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top"><span class="inline-block px-2 py-0.5 rounded text-xs font-medium bg-red-100 text-red-800">Category X</span></td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Contraindicated — দেওয়াই যাবে না</td>
+                <td class="px-3 py-2 border-b border-gray-100 text-gray-700 align-top">Thalidomide (Phocomelia), Retinoids (Isotretinoin), Statins, Warfarin, ACE Inhibitors</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">Digoxin Toxicity Management</h3>
+        <div class="border border-gray-200 rounded-lg p-4 text-sm space-y-2">
+          <p><strong>Vd অনেক বেশি (~420L):</strong> ড্রাগ Muscle টিস্যুতে লুকিয়ে থাকে, রক্তে কম।</p>
+          <div class="bg-red-50 border-l-4 border-red-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+            <span class="font-semibold text-red-700">⚠ Important: </span>
+            Hemodialysis অকার্যকর কারণ High Vd। সঠিক চিকিৎসা হলো <strong>Digibind (Digoxin Immune Fab)</strong> — অ্যান্টিবডি যা টিস্যু থেকে ড্রাগ টেনে বের করে।
+          </div>
+        </div>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">Orphan Drugs</h3>
+        <div class="my-3 p-3 bg-gray-50 border border-gray-200 rounded-lg text-sm">
+          <span class="font-semibold text-gray-900">Orphan Drugs: </span>
+          <span class="text-gray-700">বিরল রোগের ওষুধ যা কোম্পানি বানাতে চায় না (Commercial value নেই)।</span>
+        </div>
+        <ul class="list-disc list-inside space-y-1 text-sm text-gray-700 my-2 pl-2">
+          <li>Sodium Stibogluconate — for Kala-azar</li>
+          <li>N-acetylcysteine — for Paracetamol poisoning</li>
+        </ul>
+
+        <h3 class="text-base font-semibold text-gray-800 mt-5 mb-2">SEQ Strategy (Exam Technique)</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-3 text-sm">
+          <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+            <p class="font-bold text-red-700 mb-1">❌ Traditional (Wrong approach)</p>
+            <p class="text-gray-700 italic">"Write about Beta-blockers." — গরুর রচনা</p>
+          </div>
+          <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+            <p class="font-bold text-green-700 mb-1">✓ Modern SEQ (Correct)</p>
+            <p class="text-gray-700 italic">"Explain why Beta-blockers are contraindicated in Asthma?"</p>
+            <p class="text-gray-600 mt-1">→ Beta-2 blockade → Bronchoconstriction</p>
+          </div>
+        </div>
+        <div class="bg-yellow-50 border-l-4 border-yellow-400 px-4 py-2 my-3 text-sm text-gray-700 rounded-r">
+          টু-দ্য-পয়েন্ট অ্যানসার দিতে হবে, ঢালাও লেখার দরকার নেই।
+        </div>
+      </div>
+
+      <div class="text-center text-xs text-gray-400 py-4">
+        লেকচার নোট সমাপ্ত — Comprehensive Pharmacology · General Pharmacology
+      </div>
+    </main>
+  </div>
+</body>
+</html>
